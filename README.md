@@ -2,7 +2,7 @@
 
 Automated sizing of a two-stage Miller op-amp with **Python + Ngspice**, **Bayesian Optimization** and **Monte Carlo** analysis.
 
-> **ملخص بالعربية:** مشروع لأتمتة تصميم مكبر عمليات CMOS من مرحلتين: محاكاة Ngspice عبر Python، وتحسين أبعاد الترانزستورات بالتحسين البايزي، ثم تحليل تأثير تغيرات التصنيع بطريقة Monte Carlo.
+
 
 ## Specifications
 VDD = 1.8 V, load = 2 pF. Goal: **minimise power** subject to:
