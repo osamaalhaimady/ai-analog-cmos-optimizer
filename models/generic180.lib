@@ -1,0 +1,8 @@
+* Generic 180nm-like BSIM3 models for EDUCATIONAL use only (not a foundry PDK).
+* Braced fields are filled by Python to model global process variation.
+.model nch nmos level=49 version=3.3.0 tox=4.1e-9 vth0={vthn} u0={u0n}
++ k1=0.58 k2=0.0 vsat=1.0e5 rdsw=150 pclm=1.3 eta0=0.08 nfactor=1.3
++ cgso=3.7e-10 cgdo=3.7e-10 cj=1.0e-3 cjsw=2.0e-10
+.model pch pmos level=49 version=3.3.0 tox=4.1e-9 vth0={vthp} u0={u0p}
++ k1=0.60 k2=0.0 vsat=9.0e4 rdsw=300 pclm=1.2 eta0=0.08 nfactor=1.4
++ cgso=3.3e-10 cgdo=3.3e-10 cj=1.1e-3 cjsw=2.4e-10
